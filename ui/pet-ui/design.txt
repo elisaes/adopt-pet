@@ -1,0 +1,25 @@
+src/
+├─ components/
+│  ├─ PetCard.tsx
+│  ├─ Navbar.tsx
+│
+├─ pages/
+│  ├─ HomePage.tsx          # list all pets
+│  ├─ PetDetailsPage.tsx    # single pet + adopt
+│  ├─ RegisterPage.tsx
+│  ├─ MyPetsPage.tsx
+│
+├─ services/
+│  ├─ petService.ts
+│  ├─ authService.ts
+│
+├─ hooks/
+│  ├─ usePets.ts
+│  ├─ usePet.ts
+│  ├─ useMyPets.ts
+│
+├─ types/
+│  └─ pet.ts
+│
+├─ App.tsx
+└─ main.tsx

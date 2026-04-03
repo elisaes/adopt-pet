@@ -1,0 +1,34 @@
+1. User should be able to see all pets catalog
+2. user should be able to see details of an specific pet
+3. User should be able to adopt a pet
+4. User should be able to see all the pets that belong to him
+
+
+
+optional:
+- Have a DB with pets
+- Use AI to give each pet personality
+- Ask user questions and get to know him to match it with
+  an specific pet
+- User should be able to feed the pet
+- User should be able to give love to the pet
+- Pet should be able to die
+
+
+API design:
+
+PETS:
+
+- GET /pets => give the list of all pets
+- GET /pets/:petId => give details of an specific pet
+- POST /pets/:petId/adopt => allow to adopt a pet
+                             put the pet in the user pets array
+                             put the pet as adopted:true in the pet DB
+        
+AUTH
+- POST /auth/register => creates a new user, ask email, username, password
+- POST /auth/login => ask for password, check if the password belongs to user
+
+USER:
+- GET /users/:userId => give the user profile information
+- GET /users/:userId/pets => give the list of pets belonging to the user

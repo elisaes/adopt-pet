@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# React/Node
+pet-ui/node_modules/
+pet-ui/dist/
+
+# General
+.DS_Store
+*.log
+```
+
+This single `.gitignore` covers both projects since you can specify paths like `pet-ui/node_modules/`.
+
+**Your structure will look like:**
+```
+adopt-pet/
+├── .gitignore        ← one file covers everything
+├── server/           ← python server
+└── ui/
+    └── pet-ui/       ← react app

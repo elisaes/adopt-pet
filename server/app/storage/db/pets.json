@@ -1,0 +1,154 @@
+[
+  {
+    "id": "e1a7a2d0-1f20-4b7b-888f-1c4c9fa2f2a1",
+    "name": "Lola",
+    "species": "Bird",
+    "description": "Friendly and playful bird",
+    "image_url": "static/images/pets/bird.jpeg",
+    "adopted": false
+  },
+  {
+    "id": "7f9c3b6b-5c2d-4a56-b2f8-1a2d4a8e0c1b",
+    "name": "Whiskers",
+    "species": "Rabbit",
+    "description": "Curious rabbit",
+    "image_url": "static/images/pets/bunny.jpeg",
+    "adopted": false
+  },
+  {
+    "id": "a5c1d5a7-3f6e-4e12-9c7b-2d8f9b6c5e4f",
+    "name": "Fluffy",
+    "species": "Boat",
+    "description": "Gentle and soft goat",
+    "image_url": "static/images/pets/cabra.jpeg",
+    "adopted": false
+  },
+  {
+    "id": "2f4a1b8c-6c7d-42b3-9d1a-3b7e5f6d4c2a",
+    "name": "Max",
+    "species": "Cat",
+    "description": "Energetic and loyal cat",
+    "image_url": "static/images/pets/cat.jpeg",
+    "adopted": false
+  },
+  {
+    "id": "9c1b2e3d-4a5f-4b6d-9a7c-5e8f0d1b2c3d",
+    "name": "Luna",
+    "species": "Cat",
+    "description": "Quiet and loving cat",
+    "image_url": "static/images/pets/cat2.jpeg",
+    "adopted": false
+  },
+  {
+    "id": "3b5c6d7e-8f9a-4b0c-1d2e-6f7a8b9c0d1e",
+    "name": "Charlie",
+    "species": "Chicken",
+    "description": "Playful and cheerful",
+    "image_url": "static/images/pets/cheek.jpeg",
+    "adopted": false
+  },
+  {
+    "id": "1d2e3f4a-5b6c-4d7e-8f9a-0b1c2d3e4f5a",
+    "name": "Mittens",
+    "species": "Cow",
+    "description": "Loves to nap in the sun",
+    "image_url": "static/images/pets/cow.jpeg",
+    "adopted": false
+  },
+  {
+    "id": "6f7a8b9c-0d1e-4a2b-3c4d-5e6f7a8b9c0d",
+    "name": "Daisy",
+    "species": "Dog",
+    "description": "Sweet little dog",
+    "image_url": "static/images/pets/dog.jpeg",
+    "adopted": false
+  },
+  {
+    "id": "0a1b2c3d-4e5f-6a7b-8c9d-0e1f2a3b4c5d",
+    "name": "Rocky",
+    "species": "Dragon",
+    "description": "Strong and brave dragon",
+    "image_url": "static/images/pets/dragon.jpeg",
+    "adopted": false
+  },
+  {
+    "id": "5e6f7a8b-9c0d-1a2b-3c4d-5e6f7a8b9c0d",
+    "name": "Simba",
+    "species": "Fish",
+    "description": "Loves to explore",
+    "image_url": "static/images/pets/fish.jpeg",
+    "adopted": false
+  },
+  {
+    "id": "7a8b9c0d-1e2f-3a4b-5c6d-7e8f9a0b1c2d",
+    "name": "Bella",
+    "species": "Frog",
+    "description": "Gentle and kind frog",
+    "image_url": "static/images/pets/frog.jpeg",
+    "adopted": false
+  },
+  {
+    "id": "9b0c1d2e-3f4a-5b6c-7d8e-9f0a1b2c3d4e",
+    "name": "Cleo",
+    "species": "Monkey",
+    "description": "Independent and smart monkey",
+    "image_url": "static/images/pets/monkey.jpeg",
+    "adopted": false
+  },
+  {
+    "id": "2c3d4e5f-6a7b-8c9d-0f1a-2a3b4c5d6e7f",
+    "name": "Lily",
+    "species": "Owl",
+    "description": "Shy little owl",
+    "image_url": "static/images/pets/owl.jpeg",
+    "adopted": false
+  },
+  {
+    "id": "4d5e6f7a-8b9c-0d1e-2f3a-4b5c6d7e8f9a",
+    "name": "Toby",
+    "species": "Pig",
+    "description": "Energetic and friendly",
+    "image_url": "static/images/pets/pig.jpeg",
+    "adopted": false
+  },
+  {
+    "id": "6e7f8a9b-0c1d-2e3f-4a5b-6c7d8e9f0a1b",
+    "name": "Milo",
+    "species": "Bird",
+    "description": "Playful and affectionate",
+    "image_url": "static/images/pets/bird.jpeg",
+    "adopted": false
+  },
+  {
+    "id": "8f9a0b1c-2d3e-4f5a-6b7c-8d9e0f1a2b3c",
+    "name": "Nibbles",
+    "species": "Sheep",
+    "description": "Loves to nibble carrots",
+    "image_url": "static/images/pets/sheep.jpeg",
+    "adopted": false
+  },
+  {
+    "id": "0b1c2d3e-4f5a-6b7c-8d9e-0f1a2b3c4d5e",
+    "name": "Oscar",
+    "species": "Sheep",
+    "description": "Brave and loyal sheep",
+    "image_url": "static/images/pets/sheep2.jpeg",
+    "adopted": false
+  },
+  {
+    "id": "1c2d3e4f-5a6b-7c8d-9e0f-1a2b3c4d5e6f",
+    "name": "Socks",
+    "species": "Sloth",
+    "description": "Likes to chase string",
+    "image_url": "static/images/pets/sloth.jpeg",
+    "adopted": false
+  },
+  {
+    "id": "2d3e4f5a-6b7c-8d9e-0f1a-2b3c4d5e6f7a",
+    "name": "Coco",
+    "species": "Mole",
+    "description": "Soft and fluffy",
+    "image_url": "static/images/pets/topo.jpeg",
+    "adopted": false
+  }
+]
