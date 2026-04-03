@@ -35,7 +35,19 @@ export const HomePage = () => {
         </Typography>
       )}
       {user && (
-        <Typography> Hello {user.username}, ready to find you pet?</Typography>
+        <Typography
+          variant="h5"
+          sx={{
+            mb: 4,
+            textAlign: "center",
+            background: "linear-gradient(135deg, #1a470b, #093d0f)",
+            WebkitBackgroundClip: "text",
+            WebkitTextFillColor: "transparent",
+          }}
+        >
+          {" "}
+          Hello {user.username}, ready to find you pet?
+        </Typography>
       )}
 
       <Grid container spacing={3}>
