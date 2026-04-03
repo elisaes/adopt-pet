@@ -92,6 +92,7 @@ export const PetDetailsPage = () => {
                 width: "45%",
                 background:
                   "linear-gradient(160deg, rgba(113, 167, 229, 0.2), rgba(63, 202, 207, 0.1))",
+                p: 2,
               }}
             >
               <CardMedia
@@ -101,7 +102,6 @@ export const PetDetailsPage = () => {
                   width: "100%",
                   height: "100%",
                   objectFit: "contain",
-                  p: 2,
                 }}
               />
             </Box>
